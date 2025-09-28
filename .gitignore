@@ -1,0 +1,47 @@
+# --- Python / notebooks ---
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+
+# --- Envs & secrets ---
+.venv/
+venv/
+.env
+.env.* 
+*.secret
+*.key
+
+# --- Data & artifacts (keep these out of the repo) ---
+data/
+datasets/
+outputs/
+logs/
+checkpoints/
+runs/
+# common dataset/model zips
+*.zip
+*.tar
+*.tar.gz
+
+# --- Model/binary files (use Git LFS if you really must push them) ---
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# --- TensorFlow/TFLite/Training clutter ---
+*.record
+*.tfrecord
+*.ckpt-*
+events.out.tfevents.*
+
+# --- OS/Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

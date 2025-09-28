@@ -98,6 +98,7 @@ def xml_to_csv(path):
 
 
 def class_text_to_int(row_label):
+    print(f"Processing label: {row_label}")
     return label_map_dict[row_label]
 
 
